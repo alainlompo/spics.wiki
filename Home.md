@@ -15,4 +15,10 @@ Here are the main user stories
      <td>1.0.0</td>
      <td>alm</td>
    </tr>
+   <tr>
+     <td>Car insurance claim tracking</td>
+     <td>US00002</td>
+     <td>1.0.0</td>
+     <td>alm</td>
+   </tr>
 </table>
